@@ -2,8 +2,9 @@ import os
 
 # Beginner one-liner: short, clean, lands in one breath.
 text = (
-    "My wifi died for five minutes today, so I met my family. "
-    "Lovely people. They say I live here."
+    "I told my suitcase there'd be no holiday this year. Now I'm "
+    "dealing with emotional baggage, and it won't zip because I "
+    "packed for a life I can't afford."
 )
 
 assert 1 <= len(text) <= 200, len(text)
