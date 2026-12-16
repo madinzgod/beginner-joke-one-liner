@@ -3,7 +3,8 @@ import os
 # Beginner one-liner: short, clean, lands in one breath.
 text = (
     "My wifi died for five minutes, so I met my family. Lovely "
-    "people - they even offered to split the rent I can't afford."
+    "people - they split snacks, stories, and the rent I still "
+    "can't afford."
 )
 
 assert 1 <= len(text) <= 200, len(text)
