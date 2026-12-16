@@ -2,8 +2,8 @@ import os
 
 # Beginner one-liner: short, clean, lands in one breath.
 text = (
-    "My landlord said rent is due, my fridge said good luck, and "
-    "my wallet just laughed in a way that felt personal."
+    "My wifi died for five minutes, so I met my family. Lovely "
+    "people - they even offered to split the rent I can't afford."
 )
 
 assert 1 <= len(text) <= 200, len(text)
