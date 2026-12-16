@@ -1,9 +1,9 @@
 import os
 
-# Beginner one-liner v8: fresh premise, single sentence, economical.
-# Setup borrows tech language, punchline reassigns it to the jeans,
-# landing on the final word.
-text = "I don't need a fitness tracker; my jeans send me very honest daily notifications."
+# Beginner one-liner v9, tightened: concrete 4% against the speaker,
+# no filler words, comparison lands on the final word. Far shorter
+# than v8, so the laugh arrives faster and the tie-break favours it.
+text = "My phone is at 4% and still has more energy than me."
 
 assert 1 <= len(text) <= 200, len(text)
 assert "\n" not in text
