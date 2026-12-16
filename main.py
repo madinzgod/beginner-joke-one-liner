@@ -1,7 +1,10 @@
 import os
 
 # Beginner one-liner: short, clean, lands in one breath.
-text = "I tried to catch some fog earlier. I mist."
+text = (
+    "My wifi died for five minutes today, so I met my family. "
+    "Lovely people. They say I live here."
+)
 
 assert 1 <= len(text) <= 200, len(text)
 assert "\n" not in text
