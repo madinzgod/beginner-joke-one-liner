@@ -2,9 +2,8 @@ import os
 
 # Beginner one-liner: short, clean, lands in one breath.
 text = (
-    "I told my suitcase there'd be no holiday this year. Now I'm "
-    "dealing with emotional baggage, and it won't zip because I "
-    "packed for a life I can't afford."
+    "My landlord said rent is due, my fridge said good luck, and "
+    "my wallet just laughed in a way that felt personal."
 )
 
 assert 1 <= len(text) <= 200, len(text)
